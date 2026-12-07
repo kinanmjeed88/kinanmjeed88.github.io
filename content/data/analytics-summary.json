@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:42:18.189Z",
+  "generatedAt": "2026-12-07T09:58:18.699Z",
   "propertyId": "521215223",
   "source": "ga4-data-api",
   "note": "Hourly windows end at the latest hour GA4 has data for; day windows use GA4 relative dates (property timezone).",
@@ -19,7 +19,7 @@
   },
   "periods": {
     "h24": {
-      "users": 127,
+      "users": 129,
       "totalUsers": 135,
       "newUsers": 103,
       "sessions": 135,
@@ -35,10 +35,10 @@
         "sessions": 102,
         "views": 158
       },
-      "change": 0.27
+      "change": 0.29
     },
     "h48": {
-      "users": 227,
+      "users": 229,
       "totalUsers": 237,
       "newUsers": 173,
       "sessions": 237,
@@ -54,13 +54,13 @@
         "sessions": 232,
         "views": 411
       },
-      "change": 0.0365296803652968
+      "change": 0.045662100456621
     },
     "d30": {
       "users": 3226,
       "totalUsers": 3309,
       "newUsers": 2831,
-      "sessions": 3928,
+      "sessions": 3963,
       "views": 6664,
       "start": null,
       "end": null,
@@ -74,9 +74,26 @@
         "views": 8886
       },
       "change": -0.29316389132340054
+    },
+    "d365": {
+      "users": 54507,
+      "totalUsers": 54602,
+      "newUsers": 53865,
+      "sessions": 85823,
+      "views": 142605,
+      "start": null,
+      "end": null,
+      "partial": false,
+      "buckets": null,
+      "prev": {
+        "users": 0,
+        "totalUsers": 0,
+        "newUsers": 0,
+        "sessions": 0,
+        "views": 0
+      },
+      "change": null
     }
   },
-  "warnings": [
-    "year_report_failed: 4 DEADLINE_EXCEEDED: Deadline exceeded after 60.008s,metadata filters: 0.001s,remote_addr=172.217.113.4:443"
-  ]
+  "warnings": []
 }
