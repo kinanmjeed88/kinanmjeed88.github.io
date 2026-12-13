@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:39:29.698Z",
+  "generatedAt": "2026-12-13T14:31:59.485Z",
   "propertyId": "521215223",
   "source": "ga4-data-api",
   "note": "Hourly windows end at the latest hour GA4 has data for; day windows use GA4 relative dates (property timezone).",
@@ -19,11 +19,11 @@
   },
   "periods": {
     "h24": {
-      "users": 114,
-      "totalUsers": 121,
+      "users": 115,
+      "totalUsers": 122,
       "newUsers": 69,
-      "sessions": 122,
-      "views": 233,
+      "sessions": 123,
+      "views": 234,
       "start": 1797087600000,
       "end": 1797174000000,
       "partial": false,
@@ -35,14 +35,14 @@
         "sessions": 141,
         "views": 237
       },
-      "change": -0.13636363636363635
+      "change": -0.12878787878787878
     },
     "h48": {
-      "users": 246,
-      "totalUsers": 259,
+      "users": 247,
+      "totalUsers": 260,
       "newUsers": 169,
-      "sessions": 263,
-      "views": 470,
+      "sessions": 264,
+      "views": 471,
       "start": 1797001200000,
       "end": 1797174000000,
       "partial": false,
@@ -54,14 +54,14 @@
         "sessions": 259,
         "views": 457
       },
-      "change": 0
+      "change": 0.0040650406504065045
     },
     "d30": {
       "users": 2927,
       "totalUsers": 3010,
       "newUsers": 2584,
       "sessions": 3570,
-      "views": 5982,
+      "views": 5983,
       "start": null,
       "end": null,
       "partial": false,
@@ -80,7 +80,7 @@
       "totalUsers": 55141,
       "newUsers": 54399,
       "sessions": 86581,
-      "views": 143924,
+      "views": 143925,
       "start": null,
       "end": null,
       "partial": false,
