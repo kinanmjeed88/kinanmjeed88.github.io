@@ -1,67 +1,67 @@
 {
-  "generatedAt": "2026-12-22T06:54:01.944Z",
+  "generatedAt": "2026-12-22T11:49:48.507Z",
   "propertyId": "521215223",
   "source": "ga4-data-api",
   "note": "Hourly windows end at the latest hour GA4 has data for; day windows use GA4 relative dates (property timezone).",
   "hourlyRange": {
     "start": "2026-12-15T00:00:00.000Z",
-    "end": "2026-12-22T08:00:00.000Z"
+    "end": "2026-12-22T13:00:00.000Z"
   },
   "effectiveWindows": {
     "h24": {
-      "start": "2026-12-21T08:00:00.000Z",
-      "end": "2026-12-22T08:00:00.000Z"
+      "start": "2026-12-21T13:00:00.000Z",
+      "end": "2026-12-22T13:00:00.000Z"
     },
     "h48": {
-      "start": "2026-12-20T08:00:00.000Z",
-      "end": "2026-12-22T08:00:00.000Z"
+      "start": "2026-12-20T13:00:00.000Z",
+      "end": "2026-12-22T13:00:00.000Z"
     }
   },
   "periods": {
     "h24": {
-      "users": 72,
-      "totalUsers": 78,
-      "newUsers": 59,
-      "sessions": 79,
-      "views": 116,
-      "start": 1797840000000,
-      "end": 1797926400000,
+      "users": 85,
+      "totalUsers": 89,
+      "newUsers": 70,
+      "sessions": 90,
+      "views": 133,
+      "start": 1797858000000,
+      "end": 1797944400000,
       "partial": false,
-      "buckets": 23,
+      "buckets": 24,
       "prev": {
-        "users": 83,
-        "totalUsers": 89,
-        "newUsers": 64,
-        "sessions": 90,
-        "views": 156
+        "users": 73,
+        "totalUsers": 79,
+        "newUsers": 57,
+        "sessions": 80,
+        "views": 138
       },
-      "change": -0.13253012048192772
+      "change": 0.1643835616438356
     },
     "h48": {
-      "users": 155,
-      "totalUsers": 167,
-      "newUsers": 123,
-      "sessions": 169,
-      "views": 272,
-      "start": 1797753600000,
-      "end": 1797926400000,
+      "users": 158,
+      "totalUsers": 168,
+      "newUsers": 127,
+      "sessions": 170,
+      "views": 271,
+      "start": 1797771600000,
+      "end": 1797944400000,
       "partial": false,
       "buckets": 45,
       "prev": {
-        "users": 204,
-        "totalUsers": 225,
-        "newUsers": 165,
-        "sessions": 228,
-        "views": 340
+        "users": 203,
+        "totalUsers": 223,
+        "newUsers": 161,
+        "sessions": 226,
+        "views": 341
       },
-      "change": -0.24019607843137256
+      "change": -0.22167487684729065
     },
     "d30": {
-      "users": 2759,
-      "totalUsers": 2827,
-      "newUsers": 2460,
-      "sessions": 3299,
-      "views": 5637,
+      "users": 2773,
+      "totalUsers": 2841,
+      "newUsers": 2474,
+      "sessions": 3303,
+      "views": 5659,
       "start": null,
       "end": null,
       "partial": false,
@@ -73,10 +73,27 @@
         "sessions": 5164,
         "views": 8363
       },
-      "change": -0.34744560075685904
+      "change": -0.34413434247871333
+    },
+    "d365": {
+      "users": 55778,
+      "totalUsers": 55870,
+      "newUsers": 55094,
+      "sessions": 87335,
+      "views": 145373,
+      "start": null,
+      "end": null,
+      "partial": false,
+      "buckets": null,
+      "prev": {
+        "users": 0,
+        "totalUsers": 0,
+        "newUsers": 0,
+        "sessions": 0,
+        "views": 0
+      },
+      "change": null
     }
   },
-  "warnings": [
-    "year_report_failed: 4 DEADLINE_EXCEEDED: Deadline exceeded after 60.010s,LB pick: 0.001s,remote_addr=172.217.114.4:443"
-  ]
+  "warnings": []
 }
