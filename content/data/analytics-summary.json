@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T06:08:30.028Z",
+  "generatedAt": "2026-12-27T07:24:35.123Z",
   "propertyId": "521215223",
   "source": "ga4-data-api",
   "note": "Hourly windows end at the latest hour GA4 has data for; day windows use GA4 relative dates (property timezone).",
