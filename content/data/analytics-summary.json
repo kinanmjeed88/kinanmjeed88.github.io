@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T07:04:14.981Z",
+  "generatedAt": "2026-12-28T08:21:23.130Z",
   "propertyId": "521215223",
   "source": "ga4-data-api",
   "note": "Hourly windows end at the latest hour GA4 has data for; day windows use GA4 relative dates (property timezone).",
@@ -19,11 +19,11 @@
   },
   "periods": {
     "h24": {
-      "users": 72,
-      "totalUsers": 80,
-      "newUsers": 58,
-      "sessions": 80,
-      "views": 112,
+      "users": 74,
+      "totalUsers": 82,
+      "newUsers": 59,
+      "sessions": 82,
+      "views": 114,
       "start": 1798362000000,
       "end": 1798448400000,
       "partial": false,
@@ -35,14 +35,14 @@
         "sessions": 70,
         "views": 112
       },
-      "change": 0.14285714285714285
+      "change": 0.1746031746031746
     },
     "h48": {
-      "users": 135,
-      "totalUsers": 150,
-      "newUsers": 109,
-      "sessions": 150,
-      "views": 224,
+      "users": 137,
+      "totalUsers": 152,
+      "newUsers": 110,
+      "sessions": 152,
+      "views": 226,
       "start": 1798275600000,
       "end": 1798448400000,
       "partial": false,
@@ -54,14 +54,14 @@
         "sessions": 199,
         "views": 300
       },
-      "change": -0.2857142857142857
+      "change": -0.2751322751322751
     },
     "d30": {
-      "users": 2643,
-      "totalUsers": 2698,
-      "newUsers": 2345,
-      "sessions": 3131,
-      "views": 5265,
+      "users": 2644,
+      "totalUsers": 2699,
+      "newUsers": 2346,
+      "sessions": 3134,
+      "views": 5267,
       "start": null,
       "end": null,
       "partial": false,
@@ -73,14 +73,14 @@
         "sessions": 4502,
         "views": 7436
       },
-      "change": -0.28528934559221203
+      "change": -0.2850189291508924
     },
     "d365": {
       "users": 56119,
       "totalUsers": 56207,
-      "newUsers": 55482,
+      "newUsers": 55483,
       "sessions": 87953,
-      "views": 146138,
+      "views": 146140,
       "start": null,
       "end": null,
       "partial": false,
