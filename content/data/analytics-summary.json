@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-12-29T20:52:13.206Z",
+  "generatedAt": "2026-12-30T02:48:59.438Z",
   "propertyId": "521215223",
   "source": "ga4-data-api",
   "note": "Hourly windows end at the latest hour GA4 has data for; day windows use GA4 relative dates (property timezone).",
   "hourlyRange": {
-    "start": "2026-12-22T00:00:00.000Z",
-    "end": "2026-12-29T21:00:00.000Z"
+    "start": "2026-12-23T00:00:00.000Z",
+    "end": "2026-12-30T04:00:00.000Z"
   },
   "effectiveWindows": {
     "h24": {
-      "start": "2026-12-28T21:00:00.000Z",
-      "end": "2026-12-29T21:00:00.000Z"
+      "start": "2026-12-29T04:00:00.000Z",
+      "end": "2026-12-30T04:00:00.000Z"
     },
     "h48": {
-      "start": "2026-12-27T21:00:00.000Z",
-      "end": "2026-12-29T21:00:00.000Z"
+      "start": "2026-12-28T04:00:00.000Z",
+      "end": "2026-12-30T04:00:00.000Z"
     }
   },
   "periods": {
     "h24": {
-      "users": 146,
-      "totalUsers": 150,
-      "newUsers": 122,
-      "sessions": 150,
-      "views": 195,
-      "start": 1798491600000,
-      "end": 1798578000000,
+      "users": 133,
+      "totalUsers": 136,
+      "newUsers": 115,
+      "sessions": 136,
+      "views": 174,
+      "start": 1798516800000,
+      "end": 1798603200000,
       "partial": false,
       "buckets": 23,
       "prev": {
-        "users": 95,
-        "totalUsers": 100,
-        "newUsers": 78,
-        "sessions": 100,
-        "views": 131
+        "users": 113,
+        "totalUsers": 116,
+        "newUsers": 95,
+        "sessions": 116,
+        "views": 139
       },
-      "change": 0.5368421052631579
+      "change": 0.17699115044247787
     },
     "h48": {
-      "users": 241,
-      "totalUsers": 250,
-      "newUsers": 200,
-      "sessions": 250,
-      "views": 326,
-      "start": 1798405200000,
-      "end": 1798578000000,
+      "users": 246,
+      "totalUsers": 252,
+      "newUsers": 210,
+      "sessions": 252,
+      "views": 313,
+      "start": 1798430400000,
+      "end": 1798603200000,
       "partial": false,
       "buckets": 47,
       "prev": {
-        "users": 131,
-        "totalUsers": 143,
-        "newUsers": 107,
-        "sessions": 143,
-        "views": 215
+        "users": 138,
+        "totalUsers": 152,
+        "newUsers": 111,
+        "sessions": 152,
+        "views": 227
       },
-      "change": 0.8396946564885496
+      "change": 0.782608695652174
     },
     "d30": {
-      "users": 2727,
-      "totalUsers": 2779,
-      "newUsers": 2425,
-      "sessions": 3163,
-      "views": 5270,
+      "users": 2676,
+      "totalUsers": 2727,
+      "newUsers": 2385,
+      "sessions": 3099,
+      "views": 5104,
       "start": null,
       "end": null,
       "partial": false,
       "buckets": null,
       "prev": {
-        "users": 3627,
-        "totalUsers": 3724,
-        "newUsers": 3193,
-        "sessions": 4444,
-        "views": 7338
+        "users": 3540,
+        "totalUsers": 3637,
+        "newUsers": 3112,
+        "sessions": 4356,
+        "views": 7151
       },
-      "change": -0.24813895781637718
+      "change": -0.2440677966101695
     },
     "d365": {
-      "users": 56232,
-      "totalUsers": 56321,
-      "newUsers": 55650,
-      "sessions": 88190,
-      "views": 146396,
+      "users": 56245,
+      "totalUsers": 56333,
+      "newUsers": 55689,
+      "sessions": 88230,
+      "views": 146444,
       "start": null,
       "end": null,
       "partial": false,
